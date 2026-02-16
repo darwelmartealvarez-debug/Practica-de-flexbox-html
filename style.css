@@ -1,0 +1,23 @@
+ .container {
+      display: flex;
+      flex-direction: column; 
+      gap: 15px;
+      bleed: 100px;
+      margin: 30px auto; 
+    }
+
+    .box {
+      padding: 15px;
+      text-align: center;
+      color: rgb(0, 0, 0);
+    }
+
+    .box1 { background-color: rgb(10, 220, 228); }
+    .box2 { background-color: rgb(7, 240, 240); }
+    .box3 { background-color: rgb(0, 255, 234); color: black; }
+    .box4 { background-color: rgb(8, 201, 226); }
+    .box5 { background-color: rgb(7, 235, 204); }
+    .box6 { background-color: rgb(0, 225, 255); }
+    .box7 { background-color: rgba(8, 233, 222, 0.993); }
+    .box8 { background-color: rgb(10, 238, 223); }
+
